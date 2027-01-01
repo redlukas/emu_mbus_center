@@ -211,9 +211,9 @@ class EmuAllrounderV16_17val(EmuCoordinator):
         ]
 
     @property
-    def version_number(self) -> int:
+    def version_number(self) -> str:
         """Get the Version number of this device."""
-        return 16
+        return "16"
 
     @property
     def sensor_count(self) -> int:
