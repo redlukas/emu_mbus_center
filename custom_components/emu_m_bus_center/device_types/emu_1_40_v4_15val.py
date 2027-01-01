@@ -140,9 +140,9 @@ class Emu_1_40_V4_15val(EmuCoordinator):
         ]
 
     @property
-    def version_number(self) -> int:
+    def version_number(self) -> str:
         """Get the Version number of this device."""
-        return 4
+        return "4"
 
     @property
     def sensor_count(self) -> int:

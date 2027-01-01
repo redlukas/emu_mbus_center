@@ -274,9 +274,9 @@ class EmuProfessionalV25_24val(EmuCoordinator):
         ]
 
     @property
-    def version_number(self) -> int:
+    def version_number(self) -> str:
         """Get the Version number of this device."""
-        return 25
+        return "25"
 
     @property
     def sensor_count(self) -> int:

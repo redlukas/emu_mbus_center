@@ -350,7 +350,7 @@ class EmuCoordinator(DataUpdateCoordinator, metaclass=abc.ABCMeta):
 
     @property
     @abc.abstractmethod
-    def version_number(self) -> int:
+    def version_number(self) -> str:
         """Get the Version number of this device."""
 
     @property
